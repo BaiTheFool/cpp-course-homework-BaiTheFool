@@ -1,4 +1,4 @@
-# C++编译输出
+# C++ 编译输出
 *.exe
 *.obj
 *.o
@@ -6,14 +6,14 @@
 *.iobj
 *.ipdb
 
-# VS Code缓存
+# VS Code 缓存
 .vscode/*.log
 .vscode/.cache
+.vscode/backup-*/
 
-# Windows临时文件
+# Windows 临时文件
 *.tmp
 *.bak
 
 # CLion / CMake
 cmake-build-*/
-.vscode/
